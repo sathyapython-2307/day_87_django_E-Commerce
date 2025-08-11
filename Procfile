@@ -1,0 +1,1 @@
+web: gunicorn ecommerce_order_system.wsgi:application

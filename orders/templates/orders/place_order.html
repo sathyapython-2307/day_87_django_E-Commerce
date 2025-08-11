@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Place Order</title>
+</head>
+<body>
+    <h1>Place Your Order</h1>
+    <form method="post">
+        {% csrf_token %}
+        <input type="hidden" name="total_amount" value="100.00">
+        <button type="submit">Confirm Order</button>
+    </form>
+</body>
+</html>

@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: ecommerce-order-system
+    runtime: python
+    buildCommand: pip install -r requirements.txt && python manage.py migrate
+    startCommand: gunicorn ecommerce_order_system.wsgi:application
